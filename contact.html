@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>G. Greeshma | Contact</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://kit.fontawesome.com/64d58efce2.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">Greeshma's Portfolio<span></span></h2>
+            <div class="menu-toggle" id="mobile-menu-toggle">&#9776;</div>
+            <ul class="nav-links" id="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="skills.html">Skills</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="certs.html">Certifications</a></li>
+                <li><a href="achievements.html">Achievements</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="contact-section" class="section contact">
+        <h2>Contact Me</h2>
+        <div class="contact-container">
+            <form id="contactForm"> 
+                <input type="text" name="name" placeholder="Enter Your Name" required />
+                <input type="email" name="email" placeholder="Enter Your Email" required />
+                <input type="text" name="subject" placeholder="Enter Your Subject" />
+                <textarea name="message" placeholder="Enter Your Message"></textarea>
+                <button type="submit">Submit</button>
+            </form>
+            <p id="thankYouMessage" class="hidden"></p> 
+        </div>
+
+        <h2 style="margin-top: 50px;">Connect with Me</h2>
+        <div class="social-icons-wrapper">
+            <a href="https://www.linkedin.com/in/ggr-911520218" class="social-icon-circle">
+                <img src="images/linkedin.jpeg" alt="LinkedIn">
+            </a>
+            <a href="https://github.com/Greeshmardy123" class="social-icon-circle">
+                <img src="images/github.jpeg" alt="GitHub">
+            </a>
+            <a href="https://www.instagram.com/little_epic_tales?igsh=a3BqNnZxdXd0dWJs" class="social-icon-circle">
+                <img src="images/instagram.jpeg" alt="Instagram">
+            </a>
+            <a href="https://youtube.com/@little_epic_tales?si=AKFuMcPA08aREZNH" class="social-icon-circle">
+                <img src="images/youtube.webp" alt="YouTube">
+            </a>
+        </div>
+    </section>
+
+    <footer>
+        <p>© <span id="year"></span> G. Greeshma | Built with 💻</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
